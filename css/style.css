@@ -1,0 +1,128 @@
+/* ===== RESET ===== */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* ===== GLOBAL ===== */
+body {
+    font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+    line-height: 1.6;
+    color: #222;
+    background-color: #f5f5f5;
+}
+
+/* ===== CONTAINER (adaptive width) ===== */
+.container {
+    width: 100%;
+    max-width: 1100px;   /* desktop */
+    margin: 0 auto;
+    padding: 1rem;
+}
+
+/* ===== TYPOGRAPHY ===== */
+h1 {
+    font-size: 1.8rem;
+}
+
+h2 {
+    font-size: 1.4rem;
+}
+
+p {
+    margin-bottom: 1rem;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+    background: white;
+    border-bottom: 1px solid #ddd;
+}
+
+.navbar .container {
+    display: flex;
+    flex-direction: row;        /* ALWAYS horizontal */
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;            /* prevents overflow on small screens */
+}
+
+.nav-links {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;            /* allows wrapping instead of breaking */
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #333;
+    padding: 0.5rem 0;
+    border-bottom: 2px solid transparent;
+}
+
+.navbar a:hover {
+    border-bottom: 2px solid #0077ff;
+}
+
+.navbar a.active {
+    border-bottom: 2px solid #0077ff;
+    font-weight: 600;
+}
+
+/* ===== CARD ===== */
+.card {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 8px;
+    margin-top: 1.5rem;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+/* ===== FOOTER ===== */
+.footer {
+    text-align: center;
+    margin-top: 2rem;
+    padding: 1.5rem 1rem;
+    border-top: 1px solid #ddd;
+    color: #666;
+    font-size: 0.9rem;
+}
+
+/* ========================= */
+/* ===== TABLET (≥ 600px) === */
+/* ========================= */
+@media (min-width: 600px) {
+    .navbar .container {
+        flex-direction: row;     /* horizontal nav */
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    h1 {
+        font-size: 2rem;
+    }
+
+    .card {
+        padding: 2rem;
+    }
+}
+
+/* ========================= */
+/* ===== DESKTOP (≥ 900px) == */
+/* ========================= */
+@media (min-width: 900px) {
+    .container {
+        padding: 1.5rem;
+    }
+
+    h1 {
+        font-size: 2.4rem;
+    }
+
+    h2 {
+        font-size: 1.6rem;
+    }
+}
