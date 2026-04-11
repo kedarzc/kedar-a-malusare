@@ -15,12 +15,12 @@ body {
     background-color: #f5f5f5;
 }
 
-/* ===== CONTAINER (adaptive width) ===== */
+/* ===== CONTAINER ===== */
 .container {
     width: 100%;
-    max-width: 1100px;   /* desktop */
+    max-width: 1100px;
     margin: 0 auto;
-    padding: 1rem;
+    padding: 1rem 3rem;   /* extra space for arrows */
 }
 
 /* ===== TYPOGRAPHY ===== */
@@ -42,20 +42,22 @@ p {
     border-bottom: 1px solid #ddd;
 }
 
-.navbar .container {
+.nav-layout {
     display: flex;
-    flex-direction: row;        /* ALWAYS horizontal */
-    justify-content: space-between;
     align-items: center;
-    flex-wrap: wrap;            /* prevents overflow on small screens */
+    position: relative;
 }
 
+/* CENTER links */
 .nav-links {
     display: flex;
     gap: 1rem;
-    flex-wrap: wrap;            /* allows wrapping instead of breaking */
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 0 auto;
 }
 
+/* links styling */
 .navbar a {
     text-decoration: none;
     color: #333;
@@ -70,6 +72,42 @@ p {
 .navbar a.active {
     border-bottom: 2px solid #0077ff;
     font-weight: 600;
+}
+
+/* LEFT arrow */
+.icon-btn:first-of-type {
+    position: absolute;
+    left: 10px;
+}
+
+/* RIGHT arrow */
+.icon-btn:last-of-type {
+    position: absolute;
+    right: 10px;
+}
+
+/* ===== ICON BUTTONS ===== */
+.icon-btn {
+    background: none;
+    border: none;
+    padding: 6px;
+    cursor: pointer;
+}
+
+.icon {
+    width: 64px;
+    height: 64px;
+    fill: none;
+    stroke: black;
+    stroke-width: 2;
+
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    transition: fill 0.2s ease;
+}
+
+.icon-btn:hover .icon {
+    fill: #0077ff;
 }
 
 /* ===== CARD ===== */
@@ -91,16 +129,8 @@ p {
     font-size: 0.9rem;
 }
 
-/* ========================= */
-/* ===== TABLET (≥ 600px) === */
-/* ========================= */
+/* ===== TABLET ===== */
 @media (min-width: 600px) {
-    .navbar .container {
-        flex-direction: row;     /* horizontal nav */
-        justify-content: space-between;
-        align-items: center;
-    }
-
     h1 {
         font-size: 2rem;
     }
@@ -110,12 +140,10 @@ p {
     }
 }
 
-/* ========================= */
-/* ===== DESKTOP (≥ 900px) == */
-/* ========================= */
+/* ===== DESKTOP ===== */
 @media (min-width: 900px) {
     .container {
-        padding: 1.5rem;
+        padding: 1.5rem 3rem;
     }
 
     h1 {

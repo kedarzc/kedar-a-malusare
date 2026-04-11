@@ -2,8 +2,10 @@
 <html>
 <head>
     <meta charset="UTF-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Home</title>
+
+    <!-- CSS -->
     <link rel="stylesheet" href="css/style.css">
 </head>
 
@@ -11,19 +13,46 @@
 
     <!-- NAVBAR -->
     <nav class="navbar">
-        <div class="container">
-            <a href="index.html">Home</a>
-            <a href="blog.html">Blog</a>
-            <a href="projects.html">Projects</a>
-            <a href="about.html" class="active">About</a>
+        <div class="container nav-layout">
+
+            <!-- LEFT (Back) -->
+            <button onclick="goBack()">
+			<svg viewBox="0 0 24 24"  class="icon">
+				<!-- shaft -->
+				<path d="M19 12H5"/>
+				
+				<!-- arrowhead -->
+				<path d="M12 19l-7-7 7-7"/>
+			</svg>
+            </button>
+
+            <!-- CENTER (Links) -->
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="blog.html">Blog</a>
+                <a href="projects.html">Projects</a>
+                <a href="about.html" class="active">About</a>
+            </div>
+
+            <!-- RIGHT (Forward) -->
+            <button onclick="goForward()">
+				<svg viewBox="0 0 24 24"  class="icon">
+					<!-- shaft -->
+					<path d="M5 12H19"/>
+					
+					<!-- arrowhead -->
+					<path d="M12 5l7 7-7 7"/>
+				</svg>
+            </button>
+
         </div>
     </nav>
 
     <!-- MAIN CONTENT -->
     <main class="container">
         <div class="card">
-            <h1>About Me</h1>
-            <p>All about me</p>
+            <h1>About me</h1>
+            <p>This is all about me.</p>
         </div>
     </main>
 
@@ -31,6 +60,9 @@
     <footer class="footer">
         © 2026
     </footer>
+
+    <!-- JS -->
+    <script src="script.js"></script>
 
 </body>
 </html>
