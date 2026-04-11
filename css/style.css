@@ -46,7 +46,7 @@ p {
     display: flex;
     align-items: center;
     position: relative;
-	gap: 1rem;   /* scalable spacing */
+	gap: 0.5rem;   /* scalable spacing */
 }
 
 /* CENTER links */
@@ -97,8 +97,8 @@ p {
 
 .icon {
 	
-	width: 2rem;
-    height: 2rem;
+	width: 1.5rem;
+    height: 1.5rem;
 
     fill: none;
     stroke: black;
