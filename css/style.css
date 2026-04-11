@@ -46,6 +46,7 @@ p {
     display: flex;
     align-items: center;
     position: relative;
+	gap: 1rem;   /* scalable spacing */
 }
 
 /* CENTER links */
